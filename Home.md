@@ -17,6 +17,10 @@ Choose your own MAC address with your favorite editor:
     setenv ethaddr 02:XX:XX:XX:XX:XX
     ...
 
+Update git
+
+    $ git lfs pull
+
 Buid the image with root privileges:
 
     $ su
